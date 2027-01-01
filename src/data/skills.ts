@@ -1,6 +1,6 @@
 import { tech, type Tech } from "./tech";
 
-export const skillCategories = ["Frontend", "Backend", "E-commerce & CMS", "Tools & Automation", "AI & Productivity"] as const;
+export const skillCategories = ["Frontend", "Backend", "E-commerce & CMS", "Tools, Automation & AI"] as const;
 export type SkillCategory = (typeof skillCategories)[number];
 
 const list: [SkillCategory, Tech, string][] = [
@@ -18,16 +18,27 @@ const list: [SkillCategory, Tech, string][] = [
     ["E-commerce & CMS", tech.liquid, "Shopify theme templating"],
     ["E-commerce & CMS", tech.wp, "Content-managed websites"],
     ["E-commerce & CMS", tech.woo, "Online stores on WordPress"],
-    ["Tools & Automation", tech.git, "Version control"],
-    ["Tools & Automation", tech.github, "Repositories and collaboration"],
-    ["Tools & Automation", tech.cloudflare, "Workers and automation workflows"],
-    ["Tools & Automation", tech.zapier, "No-code app workflows"],
-    ["Tools & Automation", tech.make, "Visual automation scenarios"],
-    ["Tools & Automation", { ...tech.slack, name: "Slack Integrations" }, "Notifications and team workflows"],
-    ["Tools & Automation", tech.callrail, "Call tracking integrations"],
-    ["AI & Productivity", tech.chatgpt, "Research, drafting and debugging"],
-    ["AI & Productivity", tech.claude, "Code review and problem solving"],
-    ["AI & Productivity", tech.aidev, "AI-assisted coding and prompt engineering"],
+    ["Tools, Automation & AI", tech.git, "Version control"],
+    ["Tools, Automation & AI", tech.github, "Repositories and collaboration"],
+    ["Tools, Automation & AI", tech.cloudflare, "Workers and automation workflows"],
+    ["Tools, Automation & AI", tech.zapier, "No-code app workflows"],
+    ["Tools, Automation & AI", tech.make, "Visual automation scenarios"],
+    ["Tools, Automation & AI", { ...tech.slack, name: "Slack Integrations" }, "Notifications and team workflows"],
+    ["Tools, Automation & AI", tech.callrail, "Call tracking integrations"],
+    ["Tools, Automation & AI", tech.chatgpt, "Research, drafting and debugging"],
+    ["Tools, Automation & AI", tech.claude, "Code review and problem solving"],
+    ["Tools, Automation & AI", tech.aidev, "AI-assisted coding and prompt engineering"],
 ];
 
+/** Every skill. The resume lists all of them. */
 export const skills = list.map(([category, tech, note]) => ({ category, tech, note }));
+
+const featured = [
+  tech.js, tech.ts, tech.react,
+  tech.php, tech.laravel, tech.mysql, tech.rest,
+  tech.shopify, tech.liquid, tech.wp,
+  tech.cloudflare, tech.aidev,
+];
+
+/** The shorter list shown in the Skills section. */
+export const featuredSkills = skills.filter((s) => featured.includes(s.tech));

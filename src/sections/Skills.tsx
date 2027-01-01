@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useState, type CSSProperties } from "react";
 import { Section } from "../components/Section";
 import { TechIcon } from "../components/TechIcon";
-import { skillCategories, skills } from "../data/skills";
+import { featuredSkills, skillCategories } from "../data/skills";
 import { trackPointer } from "../lib/ui";
 
 const filters = ["All", ...skillCategories];
@@ -12,7 +12,7 @@ const hexToRgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i +
 
 export function Skills() {
   const [filter, setFilter] = useState("All");
-  const shown = skills.filter((s) => filter === "All" || s.category === filter);
+  const shown = featuredSkills.filter((s) => filter === "All" || s.category === filter);
 
   return (
     <Section
@@ -22,7 +22,7 @@ export function Skills() {
           Skills & <span className="grad">Technology Stack</span>
         </>
       }
-      intro="The tools I use to design, build, connect and ship. Pick a category to narrow the list."
+      intro="The main tools I use to build, connect and ship. Pick a category to narrow the list."
     >
       <div role="group" aria-label="Filter skills by category" className="mb-8 flex flex-wrap gap-2">
         {filters.map((name) => {

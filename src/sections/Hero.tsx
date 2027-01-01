@@ -81,11 +81,11 @@ export function Hero() {
             {...enter(0.08)}
             className="mt-5 font-display text-[2.4rem] font-bold leading-[1.08] tracking-tight sm:text-6xl lg:text-[3.6rem]"
           >
-            Building <span className="grad">Digital Experiences</span> That <span className="grad">Actually Work.</span>
+            I build and migrate <span className="grad">Shopify stores</span>, with <span className="grad">Laravel backends</span> and automation.
           </motion.h1>
           <motion.p {...enter(0.16)} className="mt-6 max-w-xl text-base leading-relaxed text-mute sm:text-lg">
-            I build scalable web applications, powerful e-commerce experiences, and smart automation solutions that help
-            businesses grow.
+            From custom themes and WordPress sites to API integrations and Cloudflare workflows, I help businesses sell online
+            and cut down on manual work.
           </motion.p>
           <motion.div {...enter(0.24)} className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a {...sectionLink(showProjects ? "projects" : "services")} className="btn-primary group">
