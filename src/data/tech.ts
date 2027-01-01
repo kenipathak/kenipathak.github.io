@@ -25,7 +25,6 @@ export const tech = {
   zapier: brand("Zapier", logos.zapier, "#ff6a2b"),
   make: brand("Make", logos.make, "#b06cff"),
   slack: brand("Slack", logos.slack, "#e0569a"),
-  node: brand("Node.js", logos.node, "#5FA04E"),
   chatgpt: brand("ChatGPT", logos.openai, "#0f8f74"),
   claude: brand("Claude", logos.claude, "#D97757"),
   aidev: { name: "AI-assisted development", color: "#9b6bff", glyph: "ai" } as Tech,
@@ -37,5 +36,5 @@ export const tech = {
 /** Logos in the scrolling strip under the hero. */
 export const marqueeTech: Tech[] = [
   tech.react, tech.laravel, tech.php, tech.shopify, tech.js, tech.ts,
-  tech.wp, tech.mysql, tech.node, tech.html, tech.css, tech.cloudflare,
+  tech.wp, tech.mysql, tech.html, tech.css, tech.cloudflare,
 ];
