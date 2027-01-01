@@ -9,7 +9,9 @@ npm run build    # create the finished site in dist/
 npm run preview  # check the finished site
 ```
 
-To publish, upload the contents of `dist/` to any static host.
+Live site: https://kenipathak.github.io/
+
+To publish changes, run `npm run deploy`. It builds the site and pushes it to the `gh-pages` branch, which GitHub Pages serves. Pushing to `main` saves the code but does not update the live site.
 
 ## Where things are
 
