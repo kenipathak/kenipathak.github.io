@@ -22,7 +22,7 @@ function resumeLines() {
   add(profile.name, 22, true);
   add(profile.positioning.join(" | "), 10, false, 4);
   add([profile.location, profile.email].filter(Boolean).join(" | "));
-  add(profile.linkedin.replace("https://", ""));
+  add([profile.linkedin, profile.github].filter(Boolean).join(" | ").replace(/https:\/\//g, ""));
   heading("Profile");
   add(`${profile.summary} ${profile.experienceSummary}`);
   heading("Skills");

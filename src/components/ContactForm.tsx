@@ -23,6 +23,10 @@ export function ContactForm() {
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<Status>("idle");
 
+  const mailto = `mailto:${profile.email}?subject=${encodeURIComponent(values.subject)}&body=${encodeURIComponent(
+    `${values.message}\n\n${values.name}\n${values.email}`,
+  )}`;
+
   const change = (field: Field, value: string) => {
     const next = { ...values, [field]: value };
     setValues(next);
@@ -40,7 +44,10 @@ export function ContactForm() {
       document.getElementById(`f-${first}`)?.focus();
       return;
     }
-    if (!profile.formEndpoint) return setStatus("unconnected");
+    if (!profile.formEndpoint) {
+      if (profile.email) window.location.href = mailto;
+      return setStatus("unconnected");
+    }
 
     setStatus("sending");
     try {
@@ -132,17 +139,23 @@ export function ContactForm() {
           <div className="rounded-xl border border-amber-500/50 bg-amber-50 p-4 text-sm">
             <p className="flex gap-2">
               <Info size={18} className="shrink-0 text-amber-700" />
-              Your message has not been sent. This form isn’t connected to a mail service yet. Copy it and send it to me directly.
+              {profile.email
+                ? `Your email app should open with this message ready. Press send there to reach me. If nothing opened, copy the message and email it to ${profile.email}.`
+                : "Your message has not been sent. This form isn’t connected to a mail service yet. Copy it and send it to me directly."}
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
               <button type="button" className="btn-ghost" onClick={copyMessage}>
                 <Copy size={15} />
                 Copy message
               </button>
+              {profile.email && (
+                <a className="btn-ghost" href={mailto}>
+                  Open email app
+                </a>
+              )}
               <a className="btn-ghost" href={profile.linkedin} target="_blank" rel="noreferrer">
                 Open LinkedIn
               </a>
-              {profile.email}
             </div>
           </div>
         )}

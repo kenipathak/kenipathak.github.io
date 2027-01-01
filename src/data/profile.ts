@@ -1,21 +1,31 @@
-/** Your details. Anything left as "" shows as "to be added" on the site. */
+/** Your details. */
 export const profile = {
   name: "Keni Pathak",
   title: "Full Stack Web Developer",
-  positioning: ["Full Stack Developer", "Shopify Developer", "Backend Developer", "Automation Specialist"],
+  positioning: [
+    "Full Stack Web Developer",
+    "Shopify & WordPress Specialist",
+    "Laravel & PHP Developer",
+    "REST API Integrations",
+    "Cloudflare",
+    "E-commerce Solutions",
+    "CallRail Integration",
+    "AI-Powered Development",
+  ],
   location: "Vadodara, Gujarat, India",
   summary:
-    "I am a passionate web developer experienced in building modern websites, e-commerce platforms, backend applications, and business automation solutions. I enjoy transforming complex requirements into scalable, functional, and user-friendly digital experiences.",
+    "I'm a Full Stack Web Developer with professional project experience in building, customizing, and maintaining web applications, e-commerce stores, and business websites.",
   experienceSummary:
-    "My experience includes working with Shopify, WordPress, Laravel, PHP, API integrations, automation workflows, and modern frontend technologies.",
+    "I primarily work with Shopify, WordPress, Laravel, and PHP, helping businesses turn their requirements into functional, scalable, and user-friendly digital solutions. I'm always exploring new technologies and smarter ways to build, including AI-assisted development.",
   linkedin: "https://linkedin.com/in/keni-pathak-1406131b0",
   /** Full URL, e.g. "https://github.com/username" */
-  github: "",
+  github: "https://github.com/kenipathak",
   /** Plain address, e.g. "me@example.com" */
-  email: "",
+  email: "pathakkeni1210@gmail.com",
   /** Put a photo in public/ and give its name, e.g. "photo.jpg" */
   photo: "",
-  /** URL that accepts the contact form as a JSON POST, e.g. a Formspree form URL */
+  /** URL that accepts the contact form as a JSON POST, e.g. a Formspree form URL. While "", the form opens the visitor's email app. */
   formEndpoint: "",
-  role: { title: "", company: "", dates: "" },
+  /** Company and dates appear on the site once filled in */
+  role: { title: "Full Stack Web Developer", company: "", dates: "" },
 };

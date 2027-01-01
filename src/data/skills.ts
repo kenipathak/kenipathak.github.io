@@ -20,13 +20,14 @@ const list: [SkillCategory, Tech, string][] = [
     ["E-commerce & CMS", tech.woo, "Online stores on WordPress"],
     ["Tools & Automation", tech.git, "Version control"],
     ["Tools & Automation", tech.github, "Repositories and collaboration"],
-    ["Tools & Automation", tech.cloudflare, "Edge services and automation"],
+    ["Tools & Automation", tech.cloudflare, "Workers and automation workflows"],
     ["Tools & Automation", tech.zapier, "No-code app workflows"],
     ["Tools & Automation", tech.make, "Visual automation scenarios"],
     ["Tools & Automation", { ...tech.slack, name: "Slack Integrations" }, "Notifications and team workflows"],
+    ["Tools & Automation", tech.callrail, "Call tracking integrations"],
     ["AI & Productivity", tech.chatgpt, "Research, drafting and debugging"],
     ["AI & Productivity", tech.claude, "Code review and problem solving"],
-    ["AI & Productivity", tech.aidev, "Faster build and iteration cycles"],
+    ["AI & Productivity", tech.aidev, "AI-assisted coding and prompt engineering"],
 ];
 
 export const skills = list.map(([category, tech, note]) => ({ category, tech, note }));

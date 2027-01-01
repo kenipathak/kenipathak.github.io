@@ -27,6 +27,9 @@ export function Contact() {
           <p className="leading-relaxed text-mute">
             Tell me what you’re building, moving or trying to automate. I’m based in {profile.location}.
           </p>
+          <p className="mt-4 leading-relaxed text-mute">
+            I’m happy to hear from businesses, startup founders, Shopify and WordPress agencies, recruiters and fellow developers.
+          </p>
           <dl className="mt-6 space-y-4 text-sm">
             {details.map(({ label, href, text }) => (
               <div key={label}>

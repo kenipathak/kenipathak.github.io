@@ -1,6 +1,6 @@
 import { logos } from "./logos";
 
-export type Tech = { name: string; color: string; path?: string; glyph?: "api" | "liquid" | "ai" };
+export type Tech = { name: string; color: string; path?: string; glyph?: "api" | "liquid" | "ai" | "phone" };
 
 const brand = (name: string, path: string, color: string): Tech => ({ name, path, color });
 
@@ -29,6 +29,7 @@ export const tech = {
   chatgpt: brand("ChatGPT", logos.openai, "#0f8f74"),
   claude: brand("Claude", logos.claude, "#D97757"),
   aidev: { name: "AI-assisted development", color: "#9b6bff", glyph: "ai" } as Tech,
+  callrail: { name: "CallRail", color: "#2563eb", glyph: "phone" } as Tech,
   magento: brand("Magento", logos.magento, "#f46f25"),
   whatsapp: brand("WhatsApp", logos.whatsapp, "#25d366"),
 };

@@ -6,17 +6,10 @@ import { TechIcon } from "../components/TechIcon";
 import { experience } from "../data/experience";
 import { profile } from "../data/profile";
 
-const RoleFact = ({ value, label }: { value: string; label: string }) =>
-  value ? (
-    <span>{value}</span>
-  ) : (
-    <span className="rounded-md border border-dashed border-mute/50 px-2 py-0.5 text-mute">{label} to be confirmed</span>
-  );
-
 export function Experience() {
   const timeline = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: timeline, offset: ["start 75%", "end 55%"] });
-  const { title, company, dates } = profile.role;
+  const role = [profile.role.title, profile.role.company, profile.role.dates].filter(Boolean);
 
   return (
     <Section
@@ -28,11 +21,7 @@ export function Experience() {
       }
       intro="What my web development work covers, from storefront themes to backend systems."
     >
-      <div className="mb-10 flex flex-wrap items-center gap-3 text-sm font-semibold" aria-label="Current role">
-        <RoleFact value={title} label="Job title" />
-        <RoleFact value={company} label="Company" />
-        <RoleFact value={dates} label="Dates" />
-      </div>
+      {role.length > 0 && <p className="mb-10 text-sm font-semibold">{role.join(" · ")}</p>}
       <div ref={timeline} className="relative">
         <div aria-hidden className="absolute bottom-0 left-[19px] top-0 w-px bg-line md:left-1/2" />
         <motion.div

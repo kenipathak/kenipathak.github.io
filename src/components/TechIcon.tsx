@@ -1,7 +1,7 @@
-import { Bot, Braces, Droplet } from "lucide-react";
+import { Bot, Braces, Droplet, Phone } from "lucide-react";
 import type { Tech } from "../data/tech";
 
-const glyphs = { api: Braces, liquid: Droplet, ai: Bot };
+const glyphs = { api: Braces, liquid: Droplet, ai: Bot, phone: Phone };
 
 export function TechIcon({ tech, size = 24 }: { tech: Tech; size?: number }) {
   if (tech.glyph) {
