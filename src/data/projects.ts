@@ -12,8 +12,8 @@ export type Project = {
   /** Screenshot in public/, e.g. "shop.png" */
   image?: string;
   liveUrl?: string;
+  /** Repository URL. The GitHub button appears once this is set. */
   github?: string;
-  showGithub?: boolean;
 };
 
 /** Set to true to show projects on the site, in the menu and in the resume. */
@@ -70,7 +70,6 @@ export const projects: Project[] = [
       category: "Personal project",
       preview: "order",
       status: "In development",
-      showGithub: true,
       description: "Developing an ordering experience with a React frontend, admin panel, and WhatsApp-based ordering workflow.",
       points: [
         "React storefront for browsing and ordering",

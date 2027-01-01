@@ -31,7 +31,12 @@ function resumeLines() {
     add(`${category}: ${names.join(", ")}`, 10, false, 2);
   });
   heading("Experience");
-  experience.forEach((item) => add(`- ${item.title}`));
+  const { title, company, dates } = profile.role;
+  add([title, company, dates].filter(Boolean).join(" | "), 10, true, 2);
+  experience.forEach((item) => {
+    add(item.title, 10, true, 4);
+    add(item.text);
+  });
   if (showProjects) {
     heading("Selected work");
     projects.forEach((p) => {
@@ -56,7 +61,7 @@ export function buildResumePdf() {
     }
     y -= height;
     // Plain ASCII only: byte offsets below rely on one byte per character.
-    const safe = line.text.replace(/[’‘]/g, "'").replace(/[^\x20-\x7e]/g, "").replace(/[\\()]/g, "\\$&");
+    const safe = line.text.replace(/[’‘]/g, "'").replace(/[–—]/g, "-").replace(/[^\x20-\x7e]/g, "").replace(/[\\()]/g, "\\$&");
     page += `BT /F${line.bold ? 2 : 1} ${line.size} Tf 50 ${y.toFixed(1)} Td (${safe}) Tj ET\n`;
   }
   pages.push(page);

@@ -1,7 +1,7 @@
 import type { MouseEvent } from "react";
 import { showProjects } from "../data/projects";
 
-export const navItems = ["Home", "About", "Skills", "Experience", ...(showProjects ? ["Projects"] : []), "Contact"];
+export const navItems = ["Home", ...(showProjects ? ["Projects"] : []), "About", "Skills", "Experience", "Services", "Contact"];
 
 export const prefersReducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

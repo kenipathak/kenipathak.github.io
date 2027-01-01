@@ -29,10 +29,10 @@ export default function App() {
       <main>
         <Hero />
         <TechMarquee />
+        {showProjects && <Projects />}
         <About />
         <Skills />
         <Experience />
-        {showProjects && <Projects />}
         <Services />
         <Contact />
       </main>
