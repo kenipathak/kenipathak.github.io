@@ -11,7 +11,7 @@ const lines: ReactNode[] = [
   <><Keyword>const</Keyword>{" developer = {"}</>,
   <>{"  name: "}<Str>{profile.name}</Str>,</>,
   <>{"  role: "}<Str>Full Stack Developer</Str>,</>,
-  <>{"  base: "}<Str>Vadodara, IN</Str>,</>,
+  <>{"  base: "}<Str>Gujarat, IN</Str>,</>,
   "  builds: [",
   <>{"    "}<Str>web apps</Str>,</>,
   <>{"    "}<Str>online stores</Str>,</>,

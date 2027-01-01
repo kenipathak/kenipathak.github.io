@@ -12,7 +12,7 @@ export const profile = {
     "CallRail Integration",
     "AI-Powered Development",
   ],
-  location: "Vadodara, Gujarat, India",
+  location: "Gujarat, India",
   summary:
     "I'm a Full Stack Web Developer with professional project experience in building, customizing, and maintaining web applications, e-commerce stores, and business websites.",
   experienceSummary:
