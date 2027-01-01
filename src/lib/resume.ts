@@ -1,6 +1,6 @@
 import { experience } from "../data/experience";
 import { profile } from "../data/profile";
-import { projects } from "../data/projects";
+import { projects, showProjects } from "../data/projects";
 import { skillCategories, skills } from "../data/skills";
 
 type Line = { text: string; size: number; bold: boolean; gap: number };
@@ -32,11 +32,13 @@ function resumeLines() {
   });
   heading("Experience");
   experience.forEach((item) => add(`- ${item.title}`));
-  heading("Selected work");
-  projects.forEach((p) => {
-    add(`${p.title}${p.status === "In development" ? " (in development)" : ""}`, 10, true, 4);
-    add(p.description);
-  });
+  if (showProjects) {
+    heading("Selected work");
+    projects.forEach((p) => {
+      add(`${p.title}${p.status === "In development" ? " (in development)" : ""}`, 10, true, 4);
+      add(p.description);
+    });
+  }
   return lines;
 }
 

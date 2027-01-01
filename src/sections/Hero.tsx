@@ -5,6 +5,7 @@ import { CodeWindow } from "../components/CodeWindow";
 import { SocialLinks } from "../components/SocialLinks";
 import { TechIcon } from "../components/TechIcon";
 import { profile } from "../data/profile";
+import { showProjects } from "../data/projects";
 import { tech, type Tech } from "../data/tech";
 import { downloadResume } from "../lib/resume";
 import { prefersReducedMotion, sectionLink } from "../lib/ui";
@@ -87,8 +88,8 @@ export function Hero() {
             businesses grow.
           </motion.p>
           <motion.div {...enter(0.24)} className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a {...sectionLink("projects")} className="btn-primary group">
-              Explore My Work
+            <a {...sectionLink(showProjects ? "projects" : "services")} className="btn-primary group">
+              {showProjects ? "Explore My Work" : "See How I Can Help"}
               <ArrowRight size={17} className="transition group-hover:translate-x-1" aria-hidden />
             </a>
             <button className="btn-ghost" onClick={downloadResume}>

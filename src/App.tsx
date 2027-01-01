@@ -2,6 +2,7 @@ import { MotionConfig } from "framer-motion";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 import { Overlay } from "./components/Overlay";
+import { showProjects } from "./data/projects";
 import { About } from "./sections/About";
 import { Contact } from "./sections/Contact";
 import { Experience } from "./sections/Experience";
@@ -31,7 +32,7 @@ export default function App() {
         <About />
         <Skills />
         <Experience />
-        <Projects />
+        {showProjects && <Projects />}
         <Services />
         <Contact />
       </main>

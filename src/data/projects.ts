@@ -16,6 +16,9 @@ export type Project = {
   showGithub?: boolean;
 };
 
+/** Set to true to show projects on the site, in the menu and in the resume. */
+export const showProjects: boolean = false;
+
 export const projects: Project[] = [
     {
       title: "Shopify E-commerce Development",
